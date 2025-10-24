@@ -1,0 +1,16 @@
+<?php
+
+
+use Illuminate\Database\Seeder;
+use App\Models\Role;
+
+class RoleSeeder extends Seeder {
+    public function run() {
+        Role::insert([
+            ['name' => 'Admin'],
+            ['name' => 'Employer'],
+            ['name' => 'Job Seeker'],
+        ]);
+    }
+}
+
